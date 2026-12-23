@@ -1,14 +1,32 @@
+<div align="center">
+
 # WDA Spawner Tuner (`wda-tuner`)
 
-[![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-62B47A?logo=minecraft&logoColor=white)](https://www.minecraft.net/)
-[![Forge](https://img.shields.io/badge/Forge-47%2B-1F4E79)](https://files.minecraftforge.net/)
-[![License: GPL-3.0](https://img.shields.io/badge/License-GPL--3.0--or--later-blue.svg)](LICENSE)
+**纯服务端 When Dungeons Arise 刷怪笼密度削减与 Quark 怪物盒安全转换器 / Server-side WDA spawner tuner & safe Quark Monster Box converter**
 
-> **简体中文** | [English](#english)
+**简体中文** | [English](#english)
+
+[![Release](https://img.shields.io/github/v/release/WanderingLea/wda-tuner?include_prereleases&style=flat-square&logo=github&label=Release&color=0078D7)](https://github.com/WanderingLea/wda-tuner/releases)
+[![License](https://img.shields.io/github/license/WanderingLea/wda-tuner?style=flat-square&logo=gnu&logoColor=white&label=License&color=2D2D2D)](LICENSE)
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.20.1-62B47A?style=flat-square&logo=minecraft&logoColor=white)](https://www.minecraft.net/)
+[![Loader](https://img.shields.io/badge/Loader-Forge%2047%2B-1F4E79?style=flat-square&logo=curseforge&logoColor=white)](https://files.minecraftforge.net/)
+
+[![When Dungeons Arise](https://img.shields.io/badge/When%20Dungeons%20Arise-1.20.1-D83B01?style=flat-square&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/when-dungeons-arise)
+[![Quark (Optional)](https://img.shields.io/badge/Quark%20(Optional)-4.0%2B-008272?style=flat-square&logo=curseforge&logoColor=white)](https://www.curseforge.com/minecraft/mc-mods/quark)
+[![Co-developed with Google Gemini](https://img.shields.io/badge/Co--developed%20with-Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)](https://github.com/apps/gemini-code-assist)
+
+</div>
+
+---
 
 ## 简体中文
 
 面向 **Minecraft 1.20.1 (Forge)** 的 **纯服务端**刷怪笼调优模组，专门针对 **When Dungeons Arise (WDA)** 等超大型地牢结构中“刷怪笼过于密集、无脑刷怪卡服/劝退”的问题，提供**按密度梯度智能削减**与**安全落地式 Quark 怪物盒转换**。
+
+- **当前版本**：`v1.0.0`
+- **代码仓库**：[WanderingLea/wda-tuner](https://github.com/WanderingLea/wda-tuner)
+- **开源协议**：**GNU GPL-3.0-or-later**（[LICENSE](LICENSE)），附第 7 条链接例外（[LINKING-EXCEPTION.md](LINKING-EXCEPTION.md)）
+- **贡献者**：[鲤愚 (WanderingLea)](https://github.com/WanderingLea)、[Gemini Code Assist](https://github.com/apps/gemini-code-assist)
 
 ### 核心特性
 
@@ -41,9 +59,11 @@
 .\build.ps1 -LibrariesDir "path\to\server\libraries"
 ```
 
-### 开源协议
+### 开源协议与致谢
 
-本项目基于 **GNU General Public License v3.0 or later ([LICENSE](LICENSE))** 开源，并附带针对 Minecraft、Forge 及第三方模组运行时链接的 **GPLv3 第 7 条附加许可（[LINKING-EXCEPTION.md](LINKING-EXCEPTION.md)）**。本模组完全独立编写，不依赖或包含 When Dungeons Arise 或 Quark 的任何源码与资源。
+- **开源协议**：本项目遵循 **GNU General Public License v3.0 or later (`GPL-3.0-or-later`)**，详见 [LICENSE](LICENSE)，并附带针对 Minecraft、Forge 及第三方模组运行时链接的 **GPLv3 第 7 条附加许可（[LINKING-EXCEPTION.md](LINKING-EXCEPTION.md)）**。本模组完全独立编写，不依赖或包含 When Dungeons Arise 或 Quark 的任何源码与资源。
+- **开发者与贡献者**：[鲤愚 (WanderingLea)](https://github.com/WanderingLea)、[Gemini Code Assist](https://github.com/apps/gemini-code-assist)。
+- **致谢**：感谢 When Dungeons Arise、Quark (VazkiiMods) 与 Minecraft Forge 社区。
 
 ---
 
@@ -52,6 +72,11 @@
 ## English
 
 A **server-side** spawner tuning mod for **Minecraft 1.20.1 (Forge)** targeting **When Dungeons Arise (WDA)** dungeons—combining **density-gradient spawner reduction** with **safe, grounded conversion into custom-NBT Quark Monster Boxes**.
+
+- **Current Version**: `v1.0.0`
+- **Repository**: [WanderingLea/wda-tuner](https://github.com/WanderingLea/wda-tuner)
+- **License**: **GNU GPL-3.0-or-later** ([LICENSE](LICENSE)) with Section 7 Linking Exception ([LINKING-EXCEPTION.md](LINKING-EXCEPTION.md))
+- **Contributors**: [WanderingLea](https://github.com/WanderingLea), [Gemini Code Assist](https://github.com/apps/gemini-code-assist)
 
 ### Features
 
@@ -84,6 +109,7 @@ Requires **JDK 17** and a local Forge 1.20.1 server `libraries` directory:
 .\build.ps1 -LibrariesDir "path\to\server\libraries"
 ```
 
-### License
+### License & Credits
 
-Licensed under the **GNU General Public License v3.0 or later** ([LICENSE](LICENSE)), with an **Additional Permission under GPLv3 Section 7** ([LINKING-EXCEPTION.md](LINKING-EXCEPTION.md)) permitting linking and runtime combination with Minecraft, Minecraft Forge, and independent third-party mods. This mod is an independent work and bundles no third-party source code or assets.
+- **License**: **GNU General Public License v3.0 or later** ([LICENSE](LICENSE)), with an **Additional Permission under GPLv3 Section 7** ([LINKING-EXCEPTION.md](LINKING-EXCEPTION.md)) permitting linking and runtime combination with Minecraft, Minecraft Forge, and independent third-party mods. This mod is an independent work and bundles no third-party source code or assets.
+- **Contributors**: [WanderingLea](https://github.com/WanderingLea), [Gemini Code Assist](https://github.com/apps/gemini-code-assist).
