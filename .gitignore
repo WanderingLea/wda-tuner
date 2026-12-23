@@ -1,0 +1,17 @@
+# Build artifacts
+build/
+out/
+bin/
+*.jar
+*.class
+
+# Gradle / IDE / OS
+.gradle/
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
